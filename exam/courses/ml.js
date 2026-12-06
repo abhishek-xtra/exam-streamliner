@@ -1,4 +1,4 @@
-/* CS-C3240 Machine Learning — retake in the EXAM room (your slot: Fri 11.12.2026), 2 h.
+/* CS-C3240 Machine Learning — retake in the EXAM room (your slot: Wed 16.12.2026), 2 h.
    Part 1: multiple-choice quiz in MyCourses (20 questions, 40 p). Part 2: Jupyter coding (3 questions, 15 p).
    Contents: the 50 MCQs from ML_Trends_Notes_and_50_MCQs.pdf (with their reasons), "turn the knob"
    trend questions from its trend table, formula calculations with new numbers, and code-completion /
@@ -286,7 +286,7 @@ T.mcq20 = { topic: 'l1', title: 'MCQ quiz (20 × 2 p, exam format)', hidden: tru
 XM.register({
   id: 'ml', code: 'CS-C3240', name: 'Machine Learning (retake)', short: 'ML', accent: '#FF4F6D', arena: 'CS-C3240',
   bosses: ['Gradient Golem', 'Sigmoid Serpent', 'The Principal', 'k-Nearest Knight', 'The Black Box', 'The Cluster Hive', 'Lambda', 'The Agent', 'The Next Token', 'The Examiner'],
-  exam: { date: '2026-12-11T09:00:00', tentative: true, where: 'EXAM room, Fri 11.12 (check your booked slot time)', format: 'EXAM room, 2 h: Part 1 MyCourses multiple-choice quiz (20 × 2 p), Part 2 Jupyter coding (3 questions, 15 p).',
+  exam: { date: '2026-12-16T09:00:00', tentative: true, where: 'EXAM room, Wed 16.12 (check your booked slot time)', format: 'EXAM room, 2 h: Part 1 MyCourses multiple-choice quiz (20 × 2 p), Part 2 Jupyter coding (3 questions, 15 p).',
     rules: 'Only your student card. Know your Aalto username.', notes: '<p>Part 1 is a <b>multiple-choice quiz</b> (trend / "turn the knob", "which method fits", comparisons, small calculations). Part 2 is <b>Jupyter coding</b> mirroring Assignments 1–5 (load data → split → fit → metric). This mode adds your <b>50 MCQs</b>, trend questions, 18 calculation generators and code completion.</p>' },
   topics: Object.assign({ calc: { name: 'Calculations (metrics, conv size, entropy, tf-idf, UCB, Q-learning…)', slot: 'Part 1', weight: .8 }, code: { name: 'Coding (scikit-learn / numpy)', slot: 'Part 2 · 15 p', weight: .9 } },
     Object.fromEntries(L.range(1, 11).map(l => ['l' + l, { name: `L${l} ${LECT[l]}`, slot: 'Part 1', weight: .6 }]))),

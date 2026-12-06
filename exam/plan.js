@@ -7,7 +7,7 @@ XM.plan = [
   { from: '2026-11-17', to: '2026-11-18', tasks: [
     { t: 'TU-A1300: confirm your Midterm 2 registration for Wed 9.12, 17–19 in MyCourses (deadline 18.11).' },
     { t: 'Check in Sisu what time the BA1 exam is on 2.12.' },
-    { t: 'ML: check that your EXAM slot on Fri 11.12 is booked (exam.aalto.fi).' } ] },
+    { t: 'ML: check that your EXAM slot on Wed 16.12 is booked (exam.aalto.fi).' } ] },
   { from: '2026-11-17', to: '2026-11-18', tasks: [
     { t: 'S&S moved to Mon 1.2.2027: check the S&S time and room in Sisu.' },
     { t: 'DSA Q2: identify-the-sort drills until every sort is automatic', c: 'dsa', go: 'practice' },
@@ -39,9 +39,13 @@ XM.plan = [
     { t: 'TU-A1300: the Feb 2026 Midterm 2 again, timed (2 h)', c: 'iem', go: 'papers' } ] },
   { from: '2026-12-09', to: '2026-12-09', tasks: [
     { t: 'TU-A1300 Midterm 2, 17–19 (own laptop + Excel, paper formula sheet). Morning: one mock case.', c: 'iem', go: 'exam', kind: 'mock' } ] },
-  { from: '2026-12-10', to: '2026-12-10', tasks: [
+  { from: '2026-12-10', to: '2026-12-14', tasks: [
+    { t: 'ML moved to Wed 16.12: check your EXAM slot time at exam.aalto.fi.' },
+    { t: 'ML: smart practice on your weak topics, plus code-completion drills', c: 'ml', go: 'practice' },
+    { t: 'ML: one mock exam every other day', c: 'ml', go: 'exam', kind: 'mock' } ] },
+  { from: '2026-12-15', to: '2026-12-15', tasks: [
     { t: 'ML: last mock exam, then only weak spots', c: 'ml', go: 'exam', kind: 'mock' } ] },
-  { from: '2026-12-11', to: '2026-12-11', tasks: [
+  { from: '2026-12-16', to: '2026-12-16', tasks: [
     { t: 'ML retake (EXAM room, 2 h). Bring only your student card and know your Aalto username.', c: 'ml', go: 'course' } ] },
   { from: '2027-01-04', to: '2027-01-09', tasks: [
     { t: 'PAM: formula card again (Little\'s law, bottleneck, EOQ, newsvendor), then smart practice', c: 'pam', go: 'practice' },
